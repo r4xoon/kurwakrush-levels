@@ -1,0 +1,72 @@
+{
+  "board" : {
+    "cols" : 8,
+    "rows" : 9
+  },
+  "id" : "2026-12-05",
+  "jelly" : [
+    [
+      7,
+      7
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      4,
+      7
+    ]
+  ],
+  "objective" : {
+    "moves" : 22,
+    "type" : "clearJelly"
+  },
+  "pieces" : [
+    "oscypek",
+    "kabanos",
+    "golabki",
+    "sledz",
+    "kapusta",
+    "krowki",
+    "paczki"
+  ],
+  "scoring" : {
+    "oneStar" : 6900,
+    "threeStar" : 12420,
+    "twoStar" : 9660
+  },
+  "seed" : 14923685392124320195
+}
