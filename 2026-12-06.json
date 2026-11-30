@@ -1,0 +1,27 @@
+{
+  "board" : {
+    "cols" : 6,
+    "rows" : 9
+  },
+  "id" : "2026-12-06",
+  "objective" : {
+    "moves" : 20,
+    "target" : 13100,
+    "type" : "score"
+  },
+  "pieces" : [
+    "ogorki",
+    "sledz",
+    "barszcz",
+    "krowki",
+    "pierogi",
+    "kabanos",
+    "kapusta"
+  ],
+  "scoring" : {
+    "oneStar" : 13100,
+    "threeStar" : 23580,
+    "twoStar" : 18340
+  },
+  "seed" : 4170266235569831919
+}
