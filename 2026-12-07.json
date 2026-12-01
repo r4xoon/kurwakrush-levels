@@ -1,0 +1,27 @@
+{
+  "board" : {
+    "cols" : 5,
+    "rows" : 9
+  },
+  "id" : "2026-12-07",
+  "objective" : {
+    "moves" : 30,
+    "targets" : {
+      "sledz" : 58
+    },
+    "type" : "collect"
+  },
+  "pieces" : [
+    "kabanos",
+    "placki",
+    "sledz",
+    "kapusta",
+    "krowki"
+  ],
+  "scoring" : {
+    "oneStar" : 34130,
+    "threeStar" : 61434,
+    "twoStar" : 47782
+  },
+  "seed" : 5136735609204658477
+}
