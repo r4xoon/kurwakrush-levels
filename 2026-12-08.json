@@ -1,0 +1,25 @@
+{
+  "board" : {
+    "cols" : 7,
+    "rows" : 9
+  },
+  "id" : "2026-12-08",
+  "objective" : {
+    "moves" : 28,
+    "target" : 54630,
+    "type" : "score"
+  },
+  "pieces" : [
+    "bigos",
+    "kabanos",
+    "oscypek",
+    "ogorki",
+    "zurek"
+  ],
+  "scoring" : {
+    "oneStar" : 54630,
+    "threeStar" : 98334,
+    "twoStar" : 76482
+  },
+  "seed" : 2424586158403615125
+}
