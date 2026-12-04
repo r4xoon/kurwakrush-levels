@@ -1,0 +1,28 @@
+{
+  "board" : {
+    "cols" : 8,
+    "rows" : 9
+  },
+  "id" : "2026-12-10",
+  "objective" : {
+    "moves" : 25,
+    "targets" : {
+      "sledz" : 34
+    },
+    "type" : "collect"
+  },
+  "pieces" : [
+    "placki",
+    "sledz",
+    "golabki",
+    "kapusta",
+    "kielbasa",
+    "zurek"
+  ],
+  "scoring" : {
+    "oneStar" : 20520,
+    "threeStar" : 36936,
+    "twoStar" : 28728
+  },
+  "seed" : 16548333439187698874
+}
