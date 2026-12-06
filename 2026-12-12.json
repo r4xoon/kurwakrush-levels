@@ -1,0 +1,29 @@
+{
+  "board" : {
+    "cols" : 7,
+    "rows" : 9
+  },
+  "id" : "2026-12-12",
+  "objective" : {
+    "moves" : 22,
+    "targets" : {
+      "kapusta" : 15
+    },
+    "type" : "collect"
+  },
+  "pieces" : [
+    "kapusta",
+    "golabki",
+    "pierogi",
+    "kasza",
+    "krowki",
+    "sledz",
+    "ogorki"
+  ],
+  "scoring" : {
+    "oneStar" : 13170,
+    "threeStar" : 23706,
+    "twoStar" : 18438
+  },
+  "seed" : 11447387345804869055
+}
