@@ -1,0 +1,29 @@
+{
+  "board" : {
+    "cols" : 8,
+    "rows" : 9
+  },
+  "id" : "2026-12-13",
+  "objective" : {
+    "moves" : 20,
+    "targets" : {
+      "krowki" : 19
+    },
+    "type" : "collect"
+  },
+  "pieces" : [
+    "ogorki",
+    "mielony",
+    "paczki",
+    "barszcz",
+    "krowki",
+    "sledz",
+    "kapusta"
+  ],
+  "scoring" : {
+    "oneStar" : 11400,
+    "threeStar" : 20520,
+    "twoStar" : 15960
+  },
+  "seed" : 11137430657867922173
+}
