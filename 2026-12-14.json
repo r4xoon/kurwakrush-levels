@@ -1,0 +1,25 @@
+{
+  "board" : {
+    "cols" : 5,
+    "rows" : 9
+  },
+  "id" : "2026-12-14",
+  "objective" : {
+    "moves" : 30,
+    "target" : 29220,
+    "type" : "score"
+  },
+  "pieces" : [
+    "ogorki",
+    "paczki",
+    "krowki",
+    "kabanos",
+    "sledz"
+  ],
+  "scoring" : {
+    "oneStar" : 29220,
+    "threeStar" : 52596,
+    "twoStar" : 40908
+  },
+  "seed" : 2344941969977362037
+}
