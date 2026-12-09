@@ -1,0 +1,27 @@
+{
+  "board" : {
+    "cols" : 6,
+    "rows" : 9
+  },
+  "id" : "2026-12-15",
+  "objective" : {
+    "moves" : 28,
+    "targets" : {
+      "kielbasa" : 76
+    },
+    "type" : "collect"
+  },
+  "pieces" : [
+    "kapusta",
+    "kielbasa",
+    "golabki",
+    "oscypek",
+    "zurek"
+  ],
+  "scoring" : {
+    "oneStar" : 53490,
+    "threeStar" : 96282,
+    "twoStar" : 74886
+  },
+  "seed" : 11069638053955380271
+}
