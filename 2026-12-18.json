@@ -1,0 +1,67 @@
+{
+  "board" : {
+    "cols" : 5,
+    "rows" : 9
+  },
+  "id" : "2026-12-18",
+  "jelly" : [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "objective" : {
+    "moves" : 24,
+    "type" : "clearJelly"
+  },
+  "pieces" : [
+    "sledz",
+    "barszcz",
+    "kapusta",
+    "oscypek",
+    "kabanos",
+    "zurek"
+  ],
+  "scoring" : {
+    "oneStar" : 6420,
+    "threeStar" : 11556,
+    "twoStar" : 8988
+  },
+  "seed" : 17598996343316191897
+}
