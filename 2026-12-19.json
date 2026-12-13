@@ -1,0 +1,72 @@
+{
+  "board" : {
+    "cols" : 6,
+    "rows" : 9
+  },
+  "id" : "2026-12-19",
+  "jelly" : [
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      6,
+      2
+    ]
+  ],
+  "objective" : {
+    "moves" : 22,
+    "type" : "clearJelly"
+  },
+  "pieces" : [
+    "kapusta",
+    "kasza",
+    "sledz",
+    "barszcz",
+    "placki",
+    "zurek",
+    "ogorki"
+  ],
+  "scoring" : {
+    "oneStar" : 7500,
+    "threeStar" : 13500,
+    "twoStar" : 10500
+  },
+  "seed" : 5869362477033665995
+}
