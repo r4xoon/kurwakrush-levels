@@ -1,0 +1,76 @@
+{
+  "board" : {
+    "cols" : 6,
+    "rows" : 9
+  },
+  "id" : "2026-12-20",
+  "jelly" : [
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      1,
+      4
+    ]
+  ],
+  "objective" : {
+    "moves" : 20,
+    "type" : "clearJelly"
+  },
+  "pieces" : [
+    "zurek",
+    "ogorki",
+    "sledz",
+    "golabki",
+    "kabanos",
+    "oscypek",
+    "krowki"
+  ],
+  "scoring" : {
+    "oneStar" : 6720,
+    "threeStar" : 12096,
+    "twoStar" : 9408
+  },
+  "seed" : 12676541181996909684
+}
