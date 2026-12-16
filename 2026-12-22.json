@@ -1,0 +1,25 @@
+{
+  "board" : {
+    "cols" : 5,
+    "rows" : 9
+  },
+  "id" : "2026-12-22",
+  "objective" : {
+    "moves" : 28,
+    "target" : 38630,
+    "type" : "score"
+  },
+  "pieces" : [
+    "sledz",
+    "zurek",
+    "placki",
+    "kabanos",
+    "kapusta"
+  ],
+  "scoring" : {
+    "oneStar" : 38630,
+    "threeStar" : 69534,
+    "twoStar" : 54082
+  },
+  "seed" : 9397018807605605745
+}

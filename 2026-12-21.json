@@ -1,0 +1,25 @@
+{
+  "board" : {
+    "cols" : 7,
+    "rows" : 9
+  },
+  "id" : "2026-12-21",
+  "objective" : {
+    "moves" : 30,
+    "target" : 46370,
+    "type" : "score"
+  },
+  "pieces" : [
+    "sledz",
+    "ogorki",
+    "oscypek",
+    "zurek",
+    "kasza"
+  ],
+  "scoring" : {
+    "oneStar" : 46370,
+    "threeStar" : 83466,
+    "twoStar" : 64918
+  },
+  "seed" : 1280001909197735837
+}
