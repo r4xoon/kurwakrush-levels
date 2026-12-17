@@ -1,0 +1,59 @@
+{
+  "board" : {
+    "cols" : 8,
+    "rows" : 9
+  },
+  "id" : "2026-12-23",
+  "jelly" : [
+    [
+      3,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      2,
+      4
+    ]
+  ],
+  "objective" : {
+    "moves" : 26,
+    "type" : "clearJelly"
+  },
+  "pieces" : [
+    "oscypek",
+    "mielony",
+    "golabki",
+    "kapusta",
+    "sledz",
+    "krowki"
+  ],
+  "scoring" : {
+    "oneStar" : 14250,
+    "threeStar" : 25650,
+    "twoStar" : 19950
+  },
+  "seed" : 2604143710088015586
+}
