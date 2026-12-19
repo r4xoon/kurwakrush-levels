@@ -1,0 +1,26 @@
+{
+  "board" : {
+    "cols" : 6,
+    "rows" : 9
+  },
+  "id" : "2026-12-25",
+  "objective" : {
+    "moves" : 24,
+    "target" : 17960,
+    "type" : "score"
+  },
+  "pieces" : [
+    "sledz",
+    "oscypek",
+    "kabanos",
+    "bigos",
+    "ogorki",
+    "zurek"
+  ],
+  "scoring" : {
+    "oneStar" : 17960,
+    "threeStar" : 32328,
+    "twoStar" : 25144
+  },
+  "seed" : 5820047106124711750
+}
