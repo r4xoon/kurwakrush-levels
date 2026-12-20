@@ -1,0 +1,27 @@
+{
+  "board" : {
+    "cols" : 5,
+    "rows" : 9
+  },
+  "id" : "2026-12-26",
+  "objective" : {
+    "moves" : 22,
+    "target" : 9080,
+    "type" : "score"
+  },
+  "pieces" : [
+    "sledz",
+    "bigos",
+    "kapusta",
+    "krowki",
+    "paczki",
+    "kielbasa",
+    "golabki"
+  ],
+  "scoring" : {
+    "oneStar" : 9080,
+    "threeStar" : 16344,
+    "twoStar" : 12712
+  },
+  "seed" : 11340558923278243618
+}
