@@ -1,0 +1,27 @@
+{
+  "board" : {
+    "cols" : 8,
+    "rows" : 9
+  },
+  "id" : "2026-12-27",
+  "objective" : {
+    "moves" : 20,
+    "target" : 12020,
+    "type" : "score"
+  },
+  "pieces" : [
+    "kapusta",
+    "kasza",
+    "sledz",
+    "paczki",
+    "golabki",
+    "krowki",
+    "ogorki"
+  ],
+  "scoring" : {
+    "oneStar" : 12020,
+    "threeStar" : 21636,
+    "twoStar" : 16828
+  },
+  "seed" : 9492515276254232323
+}
