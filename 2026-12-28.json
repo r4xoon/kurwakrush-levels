@@ -1,0 +1,25 @@
+{
+  "board" : {
+    "cols" : 5,
+    "rows" : 9
+  },
+  "id" : "2026-12-28",
+  "objective" : {
+    "moves" : 30,
+    "target" : 30830,
+    "type" : "score"
+  },
+  "pieces" : [
+    "barszcz",
+    "krowki",
+    "paczki",
+    "sledz",
+    "kapusta"
+  ],
+  "scoring" : {
+    "oneStar" : 30830,
+    "threeStar" : 55494,
+    "twoStar" : 43162
+  },
+  "seed" : 4826179979064116440
+}
