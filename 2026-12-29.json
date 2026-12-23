@@ -1,0 +1,27 @@
+{
+  "board" : {
+    "cols" : 8,
+    "rows" : 9
+  },
+  "id" : "2026-12-29",
+  "objective" : {
+    "moves" : 28,
+    "targets" : {
+      "zurek" : 78
+    },
+    "type" : "collect"
+  },
+  "pieces" : [
+    "zurek",
+    "sledz",
+    "kielbasa",
+    "paczki",
+    "ogorki"
+  ],
+  "scoring" : {
+    "oneStar" : 66310,
+    "threeStar" : 119358,
+    "twoStar" : 92834
+  },
+  "seed" : 14315382533277331774
+}
