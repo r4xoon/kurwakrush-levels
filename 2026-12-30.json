@@ -1,0 +1,26 @@
+{
+  "board" : {
+    "cols" : 7,
+    "rows" : 9
+  },
+  "id" : "2026-12-30",
+  "objective" : {
+    "moves" : 26,
+    "target" : 23130,
+    "type" : "score"
+  },
+  "pieces" : [
+    "sledz",
+    "mielony",
+    "placki",
+    "ogorki",
+    "barszcz",
+    "zurek"
+  ],
+  "scoring" : {
+    "oneStar" : 23130,
+    "threeStar" : 41634,
+    "twoStar" : 32382
+  },
+  "seed" : 16426799712160322036
+}
