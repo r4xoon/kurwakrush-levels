@@ -1,0 +1,28 @@
+{
+  "board" : {
+    "cols" : 7,
+    "rows" : 9
+  },
+  "id" : "2027-01-01",
+  "objective" : {
+    "moves" : 24,
+    "targets" : {
+      "zurek" : 28
+    },
+    "type" : "collect"
+  },
+  "pieces" : [
+    "paczki",
+    "kapusta",
+    "zurek",
+    "barszcz",
+    "sledz",
+    "kielbasa"
+  ],
+  "scoring" : {
+    "oneStar" : 27050,
+    "threeStar" : 48690,
+    "twoStar" : 37870
+  },
+  "seed" : 14505432815329699679
+}
