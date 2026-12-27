@@ -1,0 +1,27 @@
+{
+  "board" : {
+    "cols" : 8,
+    "rows" : 9
+  },
+  "id" : "2027-01-02",
+  "objective" : {
+    "moves" : 22,
+    "target" : 11940,
+    "type" : "score"
+  },
+  "pieces" : [
+    "sledz",
+    "ogorki",
+    "paczki",
+    "kielbasa",
+    "krowki",
+    "golabki",
+    "kapusta"
+  ],
+  "scoring" : {
+    "oneStar" : 11940,
+    "threeStar" : 21492,
+    "twoStar" : 16716
+  },
+  "seed" : 15663976888622373139
+}
