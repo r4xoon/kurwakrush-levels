@@ -1,0 +1,29 @@
+{
+  "board" : {
+    "cols" : 5,
+    "rows" : 9
+  },
+  "id" : "2027-01-03",
+  "objective" : {
+    "moves" : 20,
+    "targets" : {
+      "krowki" : 11
+    },
+    "type" : "collect"
+  },
+  "pieces" : [
+    "kapusta",
+    "sledz",
+    "golabki",
+    "oscypek",
+    "mielony",
+    "krowki",
+    "ogorki"
+  ],
+  "scoring" : {
+    "oneStar" : 10560,
+    "threeStar" : 19008,
+    "twoStar" : 14784
+  },
+  "seed" : 3643178617114598178
+}
