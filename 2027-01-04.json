@@ -1,0 +1,27 @@
+{
+  "board" : {
+    "cols" : 6,
+    "rows" : 9
+  },
+  "id" : "2027-01-04",
+  "objective" : {
+    "moves" : 30,
+    "targets" : {
+      "golabki" : 78
+    },
+    "type" : "collect"
+  },
+  "pieces" : [
+    "golabki",
+    "krowki",
+    "placki",
+    "ogorki",
+    "kasza"
+  ],
+  "scoring" : {
+    "oneStar" : 44100,
+    "threeStar" : 79380,
+    "twoStar" : 61740
+  },
+  "seed" : 1348889646332320372
+}
