@@ -1,0 +1,25 @@
+{
+  "board" : {
+    "cols" : 7,
+    "rows" : 9
+  },
+  "id" : "2027-01-05",
+  "objective" : {
+    "moves" : 28,
+    "target" : 57470,
+    "type" : "score"
+  },
+  "pieces" : [
+    "paczki",
+    "barszcz",
+    "zurek",
+    "kabanos",
+    "sledz"
+  ],
+  "scoring" : {
+    "oneStar" : 57470,
+    "threeStar" : 103446,
+    "twoStar" : 80458
+  },
+  "seed" : 18162570881412272625
+}
