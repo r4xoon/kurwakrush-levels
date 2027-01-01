@@ -1,0 +1,28 @@
+{
+  "board" : {
+    "cols" : 8,
+    "rows" : 9
+  },
+  "id" : "2027-01-07",
+  "objective" : {
+    "moves" : 25,
+    "targets" : {
+      "placki" : 41
+    },
+    "type" : "collect"
+  },
+  "pieces" : [
+    "zurek",
+    "golabki",
+    "kapusta",
+    "sledz",
+    "kielbasa",
+    "placki"
+  ],
+  "scoring" : {
+    "oneStar" : 26580,
+    "threeStar" : 47844,
+    "twoStar" : 37212
+  },
+  "seed" : 1381729640496353068
+}
