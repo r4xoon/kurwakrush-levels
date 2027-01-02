@@ -1,0 +1,26 @@
+{
+  "board" : {
+    "cols" : 5,
+    "rows" : 9
+  },
+  "id" : "2027-01-08",
+  "objective" : {
+    "moves" : 24,
+    "target" : 15180,
+    "type" : "score"
+  },
+  "pieces" : [
+    "krowki",
+    "kasza",
+    "ogorki",
+    "sledz",
+    "golabki",
+    "oscypek"
+  ],
+  "scoring" : {
+    "oneStar" : 15180,
+    "threeStar" : 27324,
+    "twoStar" : 21252
+  },
+  "seed" : 15411584156441620006
+}
